@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=TRABAJITOS
+Comment=Seguimiento de las solicitudes de trabajo que has enviado
+Exec=solicitudes.py
+Icon=org.squizzy.Trabajitos
+Terminal=false
+Categories=Office;
+Keywords=trabajo;empleo;solicitudes;curriculum;
+StartupWMClass=org.squizzy.Trabajitos
